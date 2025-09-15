@@ -1,4 +1,4 @@
-🐍 Python Learning Journey
+```🐍 Python Learning Journey```
 
 Welcome to my Python Learning Repository!
 This repository documents my journey as I learn Python from scratch, building a strong foundation in programming and problem-solving.
@@ -63,3 +63,5 @@ Feel free to open an issue or submit a pull request.
 💼 LinkedIn
 
 📧 Email: wajeedmohammed280@gmail.com
+
+```“Every expert was once a beginner. Start where you are, use what you have, and do what you can.”```
